@@ -1,0 +1,28 @@
+SOUNDPRINT - Version frontend statique
+
+WINDOWS
+1. Extraire entierement le ZIP (ne pas lancer depuis l'archive).
+2. Installer Node.js 24 depuis https://nodejs.org si absent.
+3. Double-cliquer sur LANCER-SOUNDPRINT.cmd.
+4. Le navigateur s'ouvre. Garder la fenetre du lanceur ouverte.
+
+Dans le ZIP frontend deja construit : aucune installation npm, aucun serveur
+Next.js et aucune connexion Internet ne sont necessaires pour utiliser le site.
+Node.js sert uniquement les fichiers statiques localement.
+
+Dans le projet source telecharge depuis GitHub : le lanceur installe les
+dependances et construit le site au premier lancement (Internet necessaire).
+
+MAC / LINUX
+Installer Node.js 24, ouvrir un terminal dans le dossier extrait, puis lancer :
+  node scripts/serve-static.mjs --open
+Pour le projet source, lancer d'abord npm ci puis npm run build.
+
+HEBERGEMENT
+Le contenu du dossier out peut etre publie a la racine d'un hebergement
+statique. Les visiteurs n'auront alors rien a installer : seulement ouvrir
+l'adresse du site dans leur navigateur.
+
+Ne pas ouvrir out/index.html en double-cliquant : les chemins des ressources
+et le traitement audio par Web Worker necessitent une adresse HTTP.
+L'audio est traite dans le navigateur, sans envoi a un serveur.

@@ -1,0 +1,10 @@
+{
+  "src/components/Studio.tsx": "a50468dc52a282c2a09a59163733ecdaf06fc67886c21384bf9bb508f2638e98",
+  "src/components/Poster.tsx": "1a16eaa5ed263f42900e6c45db7e3702c6bc7892e076badc59013357fc4cc018",
+  "src/components/Player.tsx": "ee601e2e45fa9c424d76b20a8cec13497b2aa7fe683108b63d6fa6c26369313b",
+  "src/components/Controls.tsx": "b3b89115596678ba54966693843cb9d8a74a354c43bcf9ad53a6c4deb75251cc",
+  "src/app/globals.css": "670caedd3ed2694edcfc85d36a39863fb9dfd3012343c8fa4684ff778e7bdebf",
+  "src/lib/history.ts": "d115a3ee9f898add91077c87f572483df4c59fe8e5c12e013193c0b806b1abd5",
+  "src/lib/presets.ts": "77e603f239ce0f06877db283655292bd4b90695087d334af266aae807c00c282",
+  "src/lib/export.ts": "fcdbc3ef57d0cb37df32dbdb425a586c177d6b64f2325788f7a71d8ce2cad4b8"
+}

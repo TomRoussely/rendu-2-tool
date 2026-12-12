@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+test-results/
+playwright-report/
+.DS_Store
+soundprint-front.zip
+soundprint-netlify.zip
+backups/
